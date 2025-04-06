@@ -19,12 +19,11 @@ The primary objective of this project was to analyze the performance of a call c
 
 ## 📈 Key Metrics Monitored
 
-* Total Calls vs Answered Calls
-* Issues Resolved
-* Call Answer Speed (in seconds)
-* Overall Satisfaction Rating
-* Time-based and Topic-based Call Distribution
-* Agent-specific performance indicators
+* Total Calls: 5,000
+* Answered Calls: 4,054 (81%)
+* Issues Resolved: 3,646
+* Average Speed to Answer: 67.52 seconds
+* Overall Satisfaction Rating: 3.4 / 5
 
 
 
@@ -32,7 +31,4 @@ The primary objective of this project was to analyze the performance of a call c
 
 
 ## Insights & Business Value
-* Identified that Afternoon is the peak time for calls, highlighting the need for more staffing during that period.
-* Found that 81% of calls are successfully answered — an opportunity to improve the remaining 19%.
-* Pinpointed high-performing agents and areas needing support or coaching.
-* Suggested operational shifts to improve resolution rates in specific topics like Contract and Admin Support.
+The Call Centre Analysis Dashboard offers a comprehensive overview of customer service performance over a defined period. It highlights critical metrics such as total call volume (5,000), answered calls (4,054), issue resolution (3,646), average call answer time (67.52 seconds), and an overall customer satisfaction rating of 3.4 out of 5. The data reveals that the majority of calls occur in the afternoon, indicating peak demand during that time slot. Agent performance is thoroughly evaluated, with Jim leading in issue resolutions and Martha receiving the highest average rating. Additionally, the dashboard provides insights into the most common call topics, such as streaming, technical support, and payment-related queries. With its clean visuals and interactive elements, the dashboard serves as a powerful tool for identifying trends, evaluating efficiency, and driving strategic improvements in call centre operations.
