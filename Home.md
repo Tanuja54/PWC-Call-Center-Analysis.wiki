@@ -12,9 +12,9 @@ The primary objective of this project was to analyze the performance of a call c
 
 ## 🛠️ Tools & Technologies Used
 
-Power BI: For dashboard creation and visualization.
-Excel/CSV: For data preprocessing and transformation.
-DAX: For calculated measures and KPIs (e.g., Answer Rate, Avg. Rating).
+* Power BI: For dashboard creation and visualization.
+* Excel/CSV: For data preprocessing and transformation.
+* DAX: For calculated measures and KPIs (e.g., Answer Rate, Avg. Rating).
 
 
 
